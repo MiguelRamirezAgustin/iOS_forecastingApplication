@@ -16,6 +16,7 @@
 		2089A6CA2FA061C80094058C /* forecastingApplicationUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2089A6C92FA061C80094058C /* forecastingApplicationUITestsLaunchTests.swift */; };
 		2089A6DF2FA067390094058C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2089A6DE2FA067390094058C /* HomeView.swift */; };
 		2089A6E12FA0680F0094058C /* DetailForecastingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2089A6E02FA0680F0094058C /* DetailForecastingView.swift */; };
+		2095FAB82FC55F4B00E015E7 /* WeatherResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2095FAB72FC55F4B00E015E7 /* WeatherResponse.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -48,6 +49,7 @@
 		2089A6C92FA061C80094058C /* forecastingApplicationUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = forecastingApplicationUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		2089A6DE2FA067390094058C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		2089A6E02FA0680F0094058C /* DetailForecastingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailForecastingView.swift; sourceTree = "<group>"; };
+		2095FAB72FC55F4B00E015E7 /* WeatherResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherResponse.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -136,6 +138,7 @@
 		2089A6DB2FA066B10094058C /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				2095FAB72FC55F4B00E015E7 /* WeatherResponse.swift */,
 			);
 			name = Models;
 			sourceTree = "<group>";
@@ -280,6 +283,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				2089A6DF2FA067390094058C /* HomeView.swift in Sources */,
+				2095FAB82FC55F4B00E015E7 /* WeatherResponse.swift in Sources */,
 				2089A6E12FA0680F0094058C /* DetailForecastingView.swift in Sources */,
 				2089A6AF2FA061C60094058C /* ContentView.swift in Sources */,
 				2089A6AD2FA061C60094058C /* forecastingApplicationApp.swift in Sources */,
