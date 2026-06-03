@@ -1,0 +1,6 @@
+framework module Pods_forecastingApplication {
+  umbrella header "Pods-forecastingApplication-umbrella.h"
+
+  export *
+  module * { export * }
+}

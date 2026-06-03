@@ -11,11 +11,14 @@ struct WeatherResponse: Decodable {
     let main: MainWeather
     let weather: [WeatherDescription]
     let name: String
+    let clouds: CloudsClass
 }
 
 struct MainWeather: Decodable {
     let temp: Double
     let humidity: Int
+    let temp_min: Double
+    let temp_max: Double
 }
 
 struct WeatherDescription: Decodable {
@@ -23,4 +26,8 @@ struct WeatherDescription: Decodable {
     let main: String
     let description: String
     let icon: String 
+}
+
+struct CloudsClass: Codable {
+    let all: Int
 }

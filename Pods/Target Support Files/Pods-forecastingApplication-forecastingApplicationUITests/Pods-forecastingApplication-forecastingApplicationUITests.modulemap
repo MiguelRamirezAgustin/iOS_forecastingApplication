@@ -1,0 +1,6 @@
+framework module Pods_forecastingApplication_forecastingApplicationUITests {
+  umbrella header "Pods-forecastingApplication-forecastingApplicationUITests-umbrella.h"
+
+  export *
+  module * { export * }
+}

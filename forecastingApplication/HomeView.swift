@@ -8,8 +8,11 @@
 import SwiftUI
 
 struct HomeView: View {
-    let options = ["Apple", "Google", "Amazon", "Facebook", "Instagram"]
+    let options = ["Mexico", "Tehuacan", "Puebla", "Mazatlan", "Oaxaca", "Tlacotepec", "Santa Maria la alta"]
     @State private var selectedOption = "Seleccionar Estado"
+    
+    
+    @StateObject private var viewModel = WeatherViewModel()
     
     var body: some View {
         VStack(spacing: 20) {
@@ -17,6 +20,8 @@ struct HomeView: View {
                 ForEach(options, id: \.self) { option in
                     Button(action: {
                         selectedOption = option
+                        viewModel.getWeather(city: option)
+    
                     }) {
                         HStack {
                             Text(option)
@@ -48,17 +53,53 @@ struct HomeView: View {
             // 2. Padding superior de 20 puntos para el selector
             .padding(.top, 20)
             
-            
-            HStack{
-                Text("Opción seleccionada: \(selectedOption)")
-                    .font(.headline)
-                    .foregroundColor(.secondary)
-                    .padding(.top, 20)
-                    .foregroundColor(/*@START_MENU_TOKEN@*/.blue/*@END_MENU_TOKEN@*/)
-                
-            }.padding(.horizontal)
-            Spacer()
-        }
+    
         .padding(.horizontal)
+        VStack(spacing: 15) {
+                        if viewModel.isLoading {
+                            // Muestra una rueda de carga mientras el servicio responde
+                            ProgressView("Buscando clima...")
+                                .padding()
+                        } else if !viewModel.errorMessage.isEmpty {
+                            // Muestra el mensaje si ocurre un error en la petición
+                            Text("❌ \(viewModel.errorMessage)")
+                                .foregroundColor(.red)
+                                .multilineTextAlignment(.center)
+                                .padding()
+                        } else if !viewModel.temperature.isEmpty {
+                            // Muestra los datos del clima cuando la respuesta es exitosa
+                            VStack(spacing: 8) {
+                                Text(viewModel.cityName)
+                                    .font(.title)
+                                    .fontWeight(.bold)
+                                
+                                Text(viewModel.temperature)
+                                    .font(.system(size: 54, weight: .semibold, design: .rounded))
+                                    .foregroundColor(.blue)
+                                
+                                Text("☁️ Nubosidad: \(viewModel.cloudiness)")
+                                    .font(.subheadline)
+                                    .foregroundColor(.gray)
+                                
+                                if !viewModel.tempMinMax.isEmpty {
+                                    Text(viewModel.tempMinMax)
+                                        .font(.headline)
+                                        .foregroundColor(.secondary)
+                                }
+                                
+                                Text(viewModel.description.capitalized)
+                                    .font(.title3)
+                                    .foregroundColor(.secondary)
+                            }
+                            .padding()
+                            .background(Color(.secondarySystemBackground))
+                            .cornerRadius(16)
+                        }
+                    }
+                    .padding(.top, 30)
+                    
+                    Spacer()
+                }
+                .padding(.horizontal)
     }
 }

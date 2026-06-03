@@ -17,6 +17,11 @@
 		2089A6DF2FA067390094058C /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2089A6DE2FA067390094058C /* HomeView.swift */; };
 		2089A6E12FA0680F0094058C /* DetailForecastingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2089A6E02FA0680F0094058C /* DetailForecastingView.swift */; };
 		2095FAB82FC55F4B00E015E7 /* WeatherResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2095FAB72FC55F4B00E015E7 /* WeatherResponse.swift */; };
+		2095FABB2FC55FDC00E015E7 /* WeatherViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2095FABA2FC55FDC00E015E7 /* WeatherViewModel.swift */; };
+		20CF83772FC5DB6900B59FA7 /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20CF83762FC5DB6900B59FA7 /* WeatherService.swift */; };
+		AEFB09F2C3F0B1CCC7713C4A /* Pods_forecastingApplicationTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B6BFDBC32C471F73D57B12CD /* Pods_forecastingApplicationTests.framework */; };
+		C220D8563596219B87AEA59E /* Pods_forecastingApplication.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E42E18C413EC95B6EB3C1981 /* Pods_forecastingApplication.framework */; };
+		E210E848DEA1486BC338A60D /* Pods_forecastingApplication_forecastingApplicationUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2AA1AE0EE5F9A23617592AB6 /* Pods_forecastingApplication_forecastingApplicationUITests.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -50,6 +55,17 @@
 		2089A6DE2FA067390094058C /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
 		2089A6E02FA0680F0094058C /* DetailForecastingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DetailForecastingView.swift; sourceTree = "<group>"; };
 		2095FAB72FC55F4B00E015E7 /* WeatherResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherResponse.swift; sourceTree = "<group>"; };
+		2095FABA2FC55FDC00E015E7 /* WeatherViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherViewModel.swift; sourceTree = "<group>"; };
+		20CF83762FC5DB6900B59FA7 /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherService.swift; sourceTree = "<group>"; };
+		2AA1AE0EE5F9A23617592AB6 /* Pods_forecastingApplication_forecastingApplicationUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_forecastingApplication_forecastingApplicationUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		327EDE76976F4BDBC00E561E /* Pods-forecastingApplication-forecastingApplicationUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-forecastingApplication-forecastingApplicationUITests.debug.xcconfig"; path = "Target Support Files/Pods-forecastingApplication-forecastingApplicationUITests/Pods-forecastingApplication-forecastingApplicationUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		4BCC50E17F0324D7855C6D6E /* Pods-forecastingApplicationTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-forecastingApplicationTests.debug.xcconfig"; path = "Target Support Files/Pods-forecastingApplicationTests/Pods-forecastingApplicationTests.debug.xcconfig"; sourceTree = "<group>"; };
+		61EA9801A4FE22E9637B633C /* Pods-forecastingApplication.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-forecastingApplication.debug.xcconfig"; path = "Target Support Files/Pods-forecastingApplication/Pods-forecastingApplication.debug.xcconfig"; sourceTree = "<group>"; };
+		8FF35427BC34ACE922993713 /* Pods-forecastingApplicationTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-forecastingApplicationTests.release.xcconfig"; path = "Target Support Files/Pods-forecastingApplicationTests/Pods-forecastingApplicationTests.release.xcconfig"; sourceTree = "<group>"; };
+		B6BFDBC32C471F73D57B12CD /* Pods_forecastingApplicationTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_forecastingApplicationTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C7DF7CED982587F472BB3B34 /* Pods-forecastingApplication-forecastingApplicationUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-forecastingApplication-forecastingApplicationUITests.release.xcconfig"; path = "Target Support Files/Pods-forecastingApplication-forecastingApplicationUITests/Pods-forecastingApplication-forecastingApplicationUITests.release.xcconfig"; sourceTree = "<group>"; };
+		E42E18C413EC95B6EB3C1981 /* Pods_forecastingApplication.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_forecastingApplication.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE19519E7648A0F21E65783B /* Pods-forecastingApplication.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-forecastingApplication.release.xcconfig"; path = "Target Support Files/Pods-forecastingApplication/Pods-forecastingApplication.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -57,6 +73,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C220D8563596219B87AEA59E /* Pods_forecastingApplication.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -64,6 +81,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				AEFB09F2C3F0B1CCC7713C4A /* Pods_forecastingApplicationTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -71,6 +89,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E210E848DEA1486BC338A60D /* Pods_forecastingApplication_forecastingApplicationUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -84,6 +103,8 @@
 				2089A6BC2FA061C80094058C /* forecastingApplicationTests */,
 				2089A6C62FA061C80094058C /* forecastingApplicationUITests */,
 				2089A6AA2FA061C60094058C /* Products */,
+				D1FDA94D0BCD69AB2D855FBF /* Pods */,
+				85CF5263150059B772B7C1AD /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -100,9 +121,11 @@
 		2089A6AB2FA061C60094058C /* forecastingApplication */ = {
 			isa = PBXGroup;
 			children = (
+				2095FAB92FC55FC600E015E7 /* ViewNodels */,
 				2089A6DC2FA066B80094058C /* Views */,
 				2089A6DB2FA066B10094058C /* Models */,
 				2089A6AC2FA061C60094058C /* forecastingApplicationApp.swift */,
+				20CF83752FC5DB1200B59FA7 /* Services */,
 				2089A6AE2FA061C60094058C /* ContentView.swift */,
 				2089A6B02FA061C80094058C /* Assets.xcassets */,
 				2089A6B22FA061C80094058C /* Preview Content */,
@@ -152,6 +175,45 @@
 			name = Views;
 			sourceTree = "<group>";
 		};
+		2095FAB92FC55FC600E015E7 /* ViewNodels */ = {
+			isa = PBXGroup;
+			children = (
+				2095FABA2FC55FDC00E015E7 /* WeatherViewModel.swift */,
+			);
+			name = ViewNodels;
+			sourceTree = "<group>";
+		};
+		20CF83752FC5DB1200B59FA7 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				20CF83762FC5DB6900B59FA7 /* WeatherService.swift */,
+			);
+			name = Services;
+			sourceTree = "<group>";
+		};
+		85CF5263150059B772B7C1AD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E42E18C413EC95B6EB3C1981 /* Pods_forecastingApplication.framework */,
+				2AA1AE0EE5F9A23617592AB6 /* Pods_forecastingApplication_forecastingApplicationUITests.framework */,
+				B6BFDBC32C471F73D57B12CD /* Pods_forecastingApplicationTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D1FDA94D0BCD69AB2D855FBF /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				61EA9801A4FE22E9637B633C /* Pods-forecastingApplication.debug.xcconfig */,
+				FE19519E7648A0F21E65783B /* Pods-forecastingApplication.release.xcconfig */,
+				327EDE76976F4BDBC00E561E /* Pods-forecastingApplication-forecastingApplicationUITests.debug.xcconfig */,
+				C7DF7CED982587F472BB3B34 /* Pods-forecastingApplication-forecastingApplicationUITests.release.xcconfig */,
+				4BCC50E17F0324D7855C6D6E /* Pods-forecastingApplicationTests.debug.xcconfig */,
+				8FF35427BC34ACE922993713 /* Pods-forecastingApplicationTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -159,9 +221,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2089A6CD2FA061C80094058C /* Build configuration list for PBXNativeTarget "forecastingApplication" */;
 			buildPhases = (
+				3D77901AF6B3D37F91EDC983 /* [CP] Check Pods Manifest.lock */,
 				2089A6A52FA061C60094058C /* Sources */,
 				2089A6A62FA061C60094058C /* Frameworks */,
 				2089A6A72FA061C60094058C /* Resources */,
+				0EF169004B0080E66EC0C5E0 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -176,6 +240,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2089A6D02FA061C80094058C /* Build configuration list for PBXNativeTarget "forecastingApplicationTests" */;
 			buildPhases = (
+				1B271ACBE39CBF86D3D55003 /* [CP] Check Pods Manifest.lock */,
 				2089A6B52FA061C80094058C /* Sources */,
 				2089A6B62FA061C80094058C /* Frameworks */,
 				2089A6B72FA061C80094058C /* Resources */,
@@ -194,9 +259,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 2089A6D32FA061C80094058C /* Build configuration list for PBXNativeTarget "forecastingApplicationUITests" */;
 			buildPhases = (
+				C27DA7F5A66D9229953366A9 /* [CP] Check Pods Manifest.lock */,
 				2089A6BF2FA061C80094058C /* Sources */,
 				2089A6C02FA061C80094058C /* Frameworks */,
 				2089A6C12FA061C80094058C /* Resources */,
+				9ACE1CA059EF79B94A9FE25E /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -277,16 +344,121 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
+/* Begin PBXShellScriptBuildPhase section */
+		0EF169004B0080E66EC0C5E0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-forecastingApplication/Pods-forecastingApplication-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-forecastingApplication/Pods-forecastingApplication-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-forecastingApplication/Pods-forecastingApplication-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		1B271ACBE39CBF86D3D55003 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-forecastingApplicationTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3D77901AF6B3D37F91EDC983 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-forecastingApplication-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9ACE1CA059EF79B94A9FE25E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-forecastingApplication-forecastingApplicationUITests/Pods-forecastingApplication-forecastingApplicationUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-forecastingApplication-forecastingApplicationUITests/Pods-forecastingApplication-forecastingApplicationUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-forecastingApplication-forecastingApplicationUITests/Pods-forecastingApplication-forecastingApplicationUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C27DA7F5A66D9229953366A9 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-forecastingApplication-forecastingApplicationUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
 		2089A6A52FA061C60094058C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				2089A6DF2FA067390094058C /* HomeView.swift in Sources */,
+				2095FABB2FC55FDC00E015E7 /* WeatherViewModel.swift in Sources */,
 				2095FAB82FC55F4B00E015E7 /* WeatherResponse.swift in Sources */,
 				2089A6E12FA0680F0094058C /* DetailForecastingView.swift in Sources */,
 				2089A6AF2FA061C60094058C /* ContentView.swift in Sources */,
 				2089A6AD2FA061C60094058C /* forecastingApplicationApp.swift in Sources */,
+				20CF83772FC5DB6900B59FA7 /* WeatherService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -360,7 +532,7 @@
 				DEBUG_INFORMATION_FORMAT = dwarf;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_DYNAMIC_NO_PIC = NO;
 				GCC_NO_COMMON_BLOCKS = YES;
@@ -375,7 +547,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -383,6 +555,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -423,7 +596,7 @@
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GCC_C_LANGUAGE_STANDARD = gnu17;
 				GCC_NO_COMMON_BLOCKS = YES;
 				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
@@ -432,18 +605,20 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
 		2089A6CE2FA061C80094058C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61EA9801A4FE22E9637B633C /* Pods-forecastingApplication.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -457,6 +632,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -472,6 +648,7 @@
 		};
 		2089A6CF2FA061C80094058C /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = FE19519E7648A0F21E65783B /* Pods-forecastingApplication.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -485,6 +662,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -500,13 +678,14 @@
 		};
 		2089A6D12FA061C80094058C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4BCC50E17F0324D7855C6D6E /* Pods-forecastingApplicationTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.newApp.forecastingApplicationTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -519,13 +698,14 @@
 		};
 		2089A6D22FA061C80094058C /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8FF35427BC34ACE922993713 /* Pods-forecastingApplicationTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.newApp.forecastingApplicationTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -538,11 +718,13 @@
 		};
 		2089A6D42FA061C80094058C /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 327EDE76976F4BDBC00E561E /* Pods-forecastingApplication-forecastingApplicationUITests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.newApp.forecastingApplicationUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -555,11 +737,13 @@
 		};
 		2089A6D52FA061C80094058C /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C7DF7CED982587F472BB3B34 /* Pods-forecastingApplication-forecastingApplicationUITests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.newApp.forecastingApplicationUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
